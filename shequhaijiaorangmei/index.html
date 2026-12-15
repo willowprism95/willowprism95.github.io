@@ -1,0 +1,1010 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>社区海角_邻里生活交流平台_社区活动与互助社区</title>
+<meta name="description" content="社区海角是面向居民的综合邻里社区平台，汇聚社区活动、邻里互助、生活资讯与社区服务，让每一条街巷都有温度，让邻里关系更近一步。">
+<meta name="keywords" content="社区海角,邻里生活,社区活动,邻里互助,社区服务,社区资讯">
+<meta name="author" content="社区海角">
+<meta property="og:title" content="社区海角_邻里生活交流平台_社区活动与互助社区">
+<meta property="og:description" content="社区海角是面向居民的综合邻里社区平台，汇聚社区活动、邻里互助、生活资讯与社区服务。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.shequhaijiao.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "社区海角",
+  "url": "https://www.shequhaijiao.example/",
+  "description": "社区海角是面向居民的综合邻里社区平台，汇聚社区活动、邻里互助、生活资讯与社区服务，让每一条街巷都有温度。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "社区海角",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=400&q=60"
+    }
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1d6f6a;
+  --brand-deep:#124a47;
+  --brand-light:#e4f1ef;
+  --accent:#e08a3c;
+  --accent-soft:#fdf1e3;
+  --ink:#1f2b2a;
+  --ink-soft:#4c5f5d;
+  --line:#d7e2e0;
+  --bg:#f6f9f8;
+  --white:#ffffff;
+  --shadow:0 8px 28px rgba(18,74,71,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;}
+p{margin:0 0 1em;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,249,248,.92);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.28rem;font-weight:800;letter-spacing:.02em;color:var(--brand-deep);
+  white-space:nowrap;
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:.7rem;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;flex-direction:column;justify-content:center;gap:.28rem;
+  width:2.6rem;height:2.4rem;border:1px solid var(--line);border-radius:.7rem;
+  background:var(--white);cursor:pointer;padding:.35rem;
+}
+.nav-toggle span{display:block;height:2px;background:var(--brand-deep);border-radius:2px;transition:.25s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;align-items:center;}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:.6rem;
+  font-size:.95rem;color:var(--ink-soft);font-weight:500;transition:.2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-deep);}
+.main-nav a:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+.nav-cta{
+  background:var(--brand);color:#fff !important;font-weight:600;
+  padding:.55rem 1.1rem !important;border-radius:999px;
+}
+.nav-cta:hover{background:var(--brand-deep) !important;}
+
+/* hero */
+.hero{position:relative;padding:4.5rem 0 3.5rem;overflow:hidden;}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(224,138,60,.16),transparent 46%),
+    radial-gradient(circle at 8% 78%,rgba(29,111,106,.14),transparent 50%);
+  z-index:0;
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.06fr .94fr;gap:2.4rem;align-items:center;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--white);border:1px solid var(--line);
+  color:var(--brand-deep);font-size:.85rem;font-weight:600;
+  padding:.35rem .85rem;border-radius:999px;margin-bottom:1.1rem;
+  box-shadow:var(--shadow);
+}
+.hero-badge i{width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);display:block;}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3.05rem);color:var(--brand-deep);letter-spacing:.01em;}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero-lead{font-size:1.06rem;color:var(--ink-soft);max-width:36rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.4rem 0 1.9rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(29,111,106,.28);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);}
+.btn-ghost{background:var(--white);color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-light);}
+.btn-accent{background:var(--accent);color:#fff;}
+.btn-accent:hover{background:#c9762c;transform:translateY(-2px);}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:1.2rem;}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2;}
+.stat span{font-size:.85rem;color:var(--ink-soft);}
+.hero-figure{
+  position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);
+  border:6px solid var(--white);
+}
+.hero-figure img{aspect-ratio:5/4;object-fit:cover;width:100%;}
+.hero-figure figcaption{
+  position:absolute;left:1rem;right:1rem;bottom:1rem;
+  background:rgba(18,74,71,.82);color:#fff;padding:.6rem .9rem;border-radius:.8rem;
+  font-size:.85rem;backdrop-filter:blur(4px);
+}
+
+/* section base */
+section{padding:3.6rem 0;}
+.section-head{max-width:46rem;margin-bottom:2rem;}
+.eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.14em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.55rem;
+}
+.section-head h2{font-size:clamp(1.45rem,2.8vw,2.1rem);color:var(--brand-deep);}
+.section-head p{color:var(--ink-soft);margin:0;}
+.alt{background:var(--white);}
+
+/* feature grid */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.4rem;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:.25s;position:relative;overflow:hidden;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand);}
+.card h3{font-size:1.08rem;color:var(--brand-deep);display:flex;align-items:center;gap:.6rem;}
+.card .ico{
+  width:2.3rem;height:2.3rem;border-radius:.75rem;background:var(--brand-light);
+  display:grid;place-items:center;font-size:1.1rem;flex:0 0 auto;
+}
+.card p{color:var(--ink-soft);font-size:.93rem;margin:0;}
+.card ul{margin:.6rem 0 0;padding-left:1.1rem;color:var(--ink-soft);font-size:.9rem;}
+
+/* filter bar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.6rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.search-box{position:relative;flex:0 1 20rem;min-width:12rem;}
+.search-box input{
+  width:100%;padding:.6rem 2.4rem .6rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--white);font-size:.9rem;
+  font-family:inherit;color:var(--ink);transition:.2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(29,111,106,.14);}
+.search-box::after{content:"⌕";position:absolute;right:1rem;top:50%;transform:translateY(-50%);color:var(--ink-soft);}
+.no-result{
+  display:none;text-align:center;color:var(--ink-soft);padding:2.2rem;
+  background:var(--white);border:1px dashed var(--line);border-radius:var(--radius);
+}
+.no-result.show{display:block;}
+
+/* posts */
+.posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem;}
+.post{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.25s;
+}
+.post:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.post img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.post-body{padding:1.15rem 1.25rem 1.25rem;display:flex;flex-direction:column;flex:1;}
+.post-tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand);
+  background:var(--brand-light);padding:.18rem .62rem;border-radius:999px;margin-bottom:.55rem;
+}
+.post h3{font-size:1.02rem;color:var(--brand-deep);}
+.post p{font-size:.9rem;color:var(--ink-soft);flex:1;}
+.post-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  border-top:1px solid var(--line);padding-top:.8rem;margin-top:.6rem;font-size:.82rem;color:var(--ink-soft);
+}
+.actions{display:flex;gap:.45rem;}
+.act{
+  border:1px solid var(--line);background:transparent;border-radius:999px;
+  padding:.28rem .7rem;font-size:.8rem;cursor:pointer;color:var(--ink-soft);
+  font-family:inherit;transition:.2s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);}
+.act.liked{background:var(--accent-soft);border-color:var(--accent);color:#b8671c;font-weight:600;}
+.act.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep);font-weight:600;}
+.act:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+
+/* story split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;}
+.split-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.8rem;}
+.split-list li{
+  display:flex;gap:.75rem;background:var(--white);border:1px solid var(--line);
+  border-radius:.9rem;padding:.85rem 1rem;font-size:.93rem;color:var(--ink-soft);transition:.2s;
+}
+.split-list li:hover{border-color:var(--brand);transform:translateX(4px);}
+.split-list b{color:var(--brand-deep);display:block;font-size:.95rem;}
+
+/* numbers band */
+.band{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:24px;padding:2.6rem 2rem;margin:0 auto;
+}
+.band h2{color:#fff;}
+.band .eyebrow{color:#ffd7a8;}
+.band-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1.6rem;margin-top:1.6rem;}
+.band-item strong{display:block;font-size:2rem;color:#ffd7a8;line-height:1.2;}
+.band-item span{color:rgba(255,255,255,.86);font-size:.9rem;}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:52rem;}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:.9rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px;}
+.faq-q i{font-style:normal;font-size:1.2rem;color:var(--accent);transition:.25s;}
+.faq-item.open .faq-q i{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 1.2rem 1.05rem;margin:0;font-size:.92rem;color:var(--ink-soft);}
+.faq-item.open .faq-a{max-height:20rem;}
+
+/* join */
+.join-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;}
+.join-card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;display:flex;flex-direction:column;gap:.6rem;transition:.25s;
+}
+.join-card:hover{border-color:var(--accent);box-shadow:var(--shadow);transform:translateY(-4px);}
+.join-card.soon{background:var(--accent-soft);border-color:#f0cba4;}
+.join-card h3{font-size:1.02rem;color:var(--brand-deep);margin:0;}
+.join-card p{font-size:.9rem;color:var(--ink-soft);margin:0;flex:1;}
+.join-card .btn{width:100%;}
+
+/* footer */
+.site-footer{background:var(--brand-deep);color:rgba(255,255,255,.82);padding:3rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.9rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;font-size:.9rem;}
+.site-footer a:hover{color:#ffd7a8;}
+.footer-logo{display:flex;align-items:center;gap:.55rem;font-size:1.2rem;font-weight:800;color:#fff;margin-bottom:.8rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:rgba(255,255,255,.6);
+}
+
+/* toast & modal & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(18,43,42,.55);display:none;
+  align-items:center;justify-content:center;z-index:180;padding:1.2rem;
+}
+.modal-backdrop.show{display:flex;}
+.modal{
+  background:var(--white);border-radius:20px;max-width:30rem;width:100%;
+  padding:1.8rem;box-shadow:0 24px 60px rgba(0,0,0,.28);position:relative;
+  animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0;}to{transform:scale(1);opacity:1;}}
+.modal h3{color:var(--brand-deep);padding-right:2rem;}
+.modal p{font-size:.93rem;color:var(--ink-soft);}
+.modal-close{
+  position:absolute;top:.9rem;right:.9rem;width:2rem;height:2rem;border-radius:50%;
+  border:1px solid var(--line);background:var(--white);cursor:pointer;font-size:1rem;
+  color:var(--ink-soft);line-height:1;
+}
+.modal-close:hover{background:var(--brand-light);color:var(--brand-deep);}
+.field{margin:1rem 0;}
+.field label{display:block;font-size:.86rem;font-weight:600;color:var(--brand-deep);margin-bottom:.35rem;}
+.field input,.field textarea{
+  width:100%;border:1px solid var(--line);border-radius:.7rem;padding:.65rem .85rem;
+  font-family:inherit;font-size:.92rem;color:var(--ink);transition:.2s;
+}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(29,111,106,.14);}
+.to-top{
+  position:fixed;right:1.3rem;bottom:1.5rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-deep);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero-figure{order:-1;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  section{padding:2.6rem 0;}
+  .nav-toggle{display:flex;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--white);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.8rem 4vw 1.1rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;align-items:stretch;gap:.2rem;}
+  .main-nav a{padding:.7rem .9rem;font-size:1rem;}
+  .nav-cta{text-align:center;margin-top:.4rem;}
+  .split{grid-template-columns:1fr;gap:1.6rem;}
+  .band{padding:2rem 1.3rem;}
+  .toolbar{flex-direction:column;align-items:stretch;}
+  .search-box{flex:1 1 auto;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero{padding:2.6rem 0 2.2rem;}
+  .hero-stats{gap:1.2rem;}
+  .hero-stats .stat strong{font-size:1.28rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="社区海角 首页">
+      <span class="logo-mark" aria-hidden="true">海</span>
+      社区海角
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于海角</a></li>
+        <li><a href="#values">社区价值</a></li>
+        <li><a href="#topics">热门话题</a></li>
+        <li><a href="#story">邻里故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="nav-cta" href="#join">加入社区</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge"><i aria-hidden="true"></i>邻里生活 · 真实温度 · 就在身边</span>
+        <h1 id="hero-title">社区海角，让每一块街巷都<em>有人回应</em></h1>
+        <p class="hero-lead">
+          社区海角是一个汇聚邻里日常的综合社区平台。我们把社区活动、邻里互助、生活资讯与便民服务放在同一片“海角”，让关心有地方落下，让求助有邻居听见。从清晨的楼组问候到傍晚的广场舞约伴，从共享工具到宠物照看，每一次微小的连接，都在悄悄改变住在这里的感觉。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">看看大家在聊什么</a>
+          <a class="btn btn-ghost" href="#about">了解社区海角</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>4.2万+</strong><span>活跃邻里成员</span></div>
+          <div class="stat"><strong>126个</strong><span>覆盖住宅片区</span></div>
+          <div class="stat"><strong>9.6千条</strong><span>热心互助记录</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=900&q=70" alt="社区居民在傍晚的小区广场上散步交流，邻里氛围融洽" loading="eager" width="900" height="720">
+        <figcaption>傍晚的社区广场，是社区海角线上线下最热闹的交汇点。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="alt" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">About Haijiao</span>
+        <h2 id="about-title">关于社区海角：一片给邻里留白的角落</h2>
+        <p>
+          城市越大，熟人越少。社区海角想做的，是把一栋栋住宅楼里各自关起门的生活，重新摊开成一份可以互相看见的社区手账。我们相信，社区不只是地址上的坐标，更是一种被记住、被托付、被顺手照应的关系。
+        </p>
+      </div>
+      <div class="story-split split">
+        <div>
+          <h3>我们为什么做“海角”</h3>
+          <p>
+            “海角”是海岸线向水中延伸的一段，既临着开阔，也守着安定。它像是社区里的公共客厅：有人带着问题来，有人带着经验来，有人只是顺路听听。社区海角不追求热闹的流量，而是追求真实的回应——每一条发帖背后，都有一个可以被找到的邻居。
+          </p>
+          <p>
+            我们按楼栋、片区和兴趣三个维度搭建讨论空间，让信息不再被淹没在茫茫信息流里。你关心的垃圾分类安排、电梯检修通知、周末亲子活动、闲置物品交换，都能在对应的社区海角板块里被精准找到。管理员由居民志愿担任，规则公开、议事透明。
+          </p>
+          <ul class="split-list">
+            <li><span aria-hidden="true">🏘️</span><div><b>楼组自治</b>按楼栋建立专属讨论区，通知直达每一户。</div></li>
+            <li><span aria-hidden="true">🤝</span><div><b>互助优先</b>求助与援手并排展示，让善意被快速匹配。</div></li>
+            <li><span aria-hidden="true">📣</span><div><b>资讯聚合</b>把物业公告、街道通知和居民自发信息汇总分区。</div></li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="社区海角居民围坐在一起讨论社区事务，桌上摆着活动资料" loading="lazy" width="800" height="600">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section id="values" aria-labelledby="values-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Community Value</span>
+        <h2 id="values-title">社区海角能为邻里做什么</h2>
+        <p>从日常琐事到共同议题，社区海角覆盖居民最常遇到的四类场景，把分散的善意沉淀成可复用的社区资源。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3><span class="ico" aria-hidden="true">📅</span>社区活动召集</h3>
+          <p>周末亲子市集、长者健康讲座、青年羽毛球约伴、环保旧物置换，社区海角让活动发布与报名一步完成，人数、时间、地点一目了然。</p>
+          <ul>
+            <li>活动一键报名与名额提醒</li>
+            <li>活动回顾图文沉淀</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3><span class="ico" aria-hidden="true">🛠️</span>邻里互助响应</h3>
+          <p>借一把电钻、代收一次快递、帮忙照看半天宠物，社区海角的互助板块按距离与时间排序，让最近的邻居先看到你的需要。</p>
+          <ul>
+            <li>求助状态可标记完成</li>
+            <li>互助积分与感谢墙</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3><span class="ico" aria-hidden="true">📰</span>生活资讯速递</h3>
+          <p>停水停电、道路施工、垃圾分类新规、周边商业开业，社区海角把与生活相关的消息整理成清晰的时间线，减少反复打听。</p>
+          <ul>
+            <li>重要通知置顶提醒</li>
+            <li>按片区订阅本地资讯</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3><span class="ico" aria-hidden="true">🎪</span>社区文化共建</h3>
+          <p>兴趣小组、楼栋分享会、社区摄影展，社区海角鼓励居民讲述自己的生活经验，让不同年龄、不同职业的邻居真正坐到一起。</p>
+          <ul>
+            <li>兴趣标签自由组合</li>
+            <li>线下见面会与共创活动</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NUMBERS BAND -->
+  <section aria-labelledby="band-title">
+    <div class="container">
+      <div class="band">
+        <span class="eyebrow">Community Data</span>
+        <h2 id="band-title">社区海角的日常刻度</h2>
+        <p style="color:rgba(255,255,255,.85);max-width:44rem;">
+          这些数字来自真实的邻里互动记录，它们不追求宏大，却记录着一个社区如何慢慢变得熟悉。
+        </p>
+        <div class="band-grid">
+          <div class="band-item"><strong>12,860</strong><span>年度社区活动参与人次</span></div>
+          <div class="band-item"><strong>3,470</strong><span>完成匹配的邻里互助</span></div>
+          <div class="band-item"><strong>58</strong><span>居民志愿管理员</span></div>
+          <div class="band-item"><strong>96%</strong><span>求助信息 24 小时内获回应</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOPICS with filter -->
+  <section id="topics" class="alt" aria-labelledby="topics-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Hot Topics</span>
+        <h2 id="topics-title">社区海角热门话题</h2>
+        <p>按标签筛选你想关心的内容，或者直接搜索一段文字，看看其他邻居正在讨论什么。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="话题标签筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="activity">社区活动</button>
+          <button class="chip" data-filter="help">邻里互助</button>
+          <button class="chip" data-filter="news">生活资讯</button>
+          <button class="chip" data-filter="culture">社区文化</button>
+        </div>
+        <div class="search-box">
+          <label class="sr-only" for="topicSearch">搜索话题</label>
+          <input type="search" id="topicSearch" placeholder="搜索话题关键词">
+        </div>
+      </div>
+
+      <div class="posts" id="postList">
+        <article class="post" data-cat="activity" data-keywords="亲子 市集 周末 儿童">
+          <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=700&q=70" alt="社区海角周末亲子市集现场，家长和孩子在摊位前挑选物品" loading="lazy" width="700" height="394">
+          <div class="post-body">
+            <span class="post-tag">社区活动</span>
+            <h3>周末亲子市集，今年第三次开张</h3>
+            <p>由社区海角妈妈群自发组织的亲子市集，将在中心广场连办两天。孩子们可以带来闲置绘本与玩具，用交换代替买卖，现场还有手作体验区。</p>
+            <div class="post-foot">
+              <span>参与 248 人</span>
+              <div class="actions">
+                <button class="act like" data-count="36" aria-label="为这个话题点赞">♥ 点赞 <b>36</b></button>
+                <button class="act save" aria-label="收藏这个话题">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="help" data-keywords="工具 借用 电钻 装修">
+          <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=700&q=70" alt="邻居在社区海角工具墙上借取电钻与螺丝刀等家用工具" loading="lazy" width="700" height="394">
+          <div class="post-body">
+            <span class="post-tag">邻里互助</span>
+            <h3>共享工具墙上线，电钻梯子都能借</h3>
+            <p>由 5 号楼热心居民发起，工具墙已收录 30 余件家用工具，凭社区海角账号登记即可免费借用，归还时顺手清洁一下是大家的默契。</p>
+            <div class="post-foot">
+              <span>已借出 112 次</span>
+              <div class="actions">
+                <button class="act like" data-count="51" aria-label="为这个话题点赞">♥ 点赞 <b>51</b></button>
+                <button class="act save" aria-label="收藏这个话题">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="news" data-keywords="停水 通知 检修 施工">
+          <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=700&q=70" alt="社区公告栏张贴着给居民的生活资讯通知，居民正在阅读" loading="lazy" width="700" height="394">
+          <div class="post-body">
+            <span class="post-tag">生活资讯</span>
+            <h3>本周三片区二次供水检修安排</h3>
+            <p>社区海角从物业处核实：周三 9:00—15:00 对 A、B 两区进行二次供水设施检修，请提前储水。具体楼栋受影响范围以现场张贴为准。</p>
+            <div class="post-foot">
+              <span>1,206 人已读</span>
+              <div class="actions">
+                <button class="act like" data-count="22" aria-label="为这个话题点赞">♥ 点赞 <b>22</b></button>
+                <button class="act save" aria-label="收藏这个话题">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="culture" data-keywords="摄影 展览 作品 居民">
+          <img src="https://images.unsplash.com/photo-1500051638674-ff996a0ec29e?auto=format&fit=crop&w=700&q=70" alt="居民摄影展在社区海角文化长廊布置，墙上挂满社区生活照片" loading="lazy" width="700" height="394">
+          <div class="post-body">
+            <span class="post-tag">社区文化</span>
+            <h3>“我家的窗”居民摄影展征集</h3>
+            <p>从阳台到楼道，从清晨到黄昏，社区海角邀请居民用一张照片记录生活里的细节。入选作品将在文化长廊展出一个月。</p>
+            <div class="post-foot">
+              <span>已投稿 87 组</span>
+              <div class="actions">
+                <button class="act like" data-count="44" aria-label="为这个话题点赞">♥ 点赞 <b>44</b></button>
+                <button class="act save" aria-label="收藏这个话题">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="help" data-keywords="宠物 照看 遛狗 寄养">
+          <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?auto=format&fit=crop&w=700&q=70" alt="社区海角邻里互助中，一位居民正在照看邻居家的小狗" loading="lazy" width="700" height="394">
+          <div class="post-body">
+            <span class="post-tag">邻里互助</span>
+            <h3>出门三天，想找位靠谱的“临时铲屎官”</h3>
+            <p>已经过社区海角实名认证的照看者可选，按次记录喂食与遛弯情况。发起人建议同时留下宠物常用联系卡，方便突发时联络。</p>
+            <div class="post-foot">
+              <span>已有 4 位邻居回应</span>
+              <div class="actions">
+                <button class="act like" data-count="29" aria-label="为这个话题点赞">♥ 点赞 <b>29</b></button>
+                <button class="act save" aria-label="收藏这个话题">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="activity" data-keywords="羽毛球 运动 约伴 球场">
+          <img src="https://images.unsplash.com/photo-1523528283115-9bf9b1699245?auto=format&fit=crop&w=700&q=70" alt="社区海角羽毛球约伴活动，居民在室内球场对打" loading="lazy" width="700" height="394">
+          <div class="post-body">
+            <span class="post-tag">社区活动</span>
+            <h3>周三晚羽毛球约伴，双打缺两人</h3>
+            <p>社区中心球馆 19:30 开场，已约 6 人，欢迎有基础或无基础的邻居加入。社区海角提醒：请自备球拍并穿运动鞋入场。</p>
+            <div class="post-foot">
+              <span>每周三固定</span>
+              <div class="actions">
+                <button class="act like" data-count="18" aria-label="为这个话题点赞">♥ 点赞 <b>18</b></button>
+                <button class="act save" aria-label="收藏这个话题">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="news" data-keywords="垃圾分类 回收 指南 志愿者">
+          <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=700&q=70" alt="社区海角垃圾分类指导点，居民在志愿者帮助下投放可回收物" loading="lazy" width="700" height="394">
+          <div class="post-body">
+            <span class="post-tag">生活资讯</span>
+            <h3>新版分类投放指南与值守时段更新</h3>
+            <p>分类点值守时间调整为每日 7:00—9:00、18:00—20:00。社区海角同步上线图文对照表，点击帖子即可查看常见易混物品归类。</p>
+            <div class="post-foot">
+              <span>来自 12 个片区的反馈</span>
+              <div class="actions">
+                <button class="act like" data-count="33" aria-label="为这个话题点赞">♥ 点赞 <b>33</b></button>
+                <button class="act save" aria-label="收藏这个话题">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="culture" data-keywords="读书 分享会 图书角 阅读">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=70" alt="居民在社区海角图书角围坐阅读并交流读书心得" loading="lazy" width="700" height="394">
+          <div class="post-body">
+            <span class="post-tag">社区文化</span>
+            <h3>楼栋图书角焕新，欢迎捐书换书</h3>
+            <p>旧书柜经过居民志愿翻新后重新开放，现已收录 600 余册图书。社区海角倡议“读一本留一句”，让每本书都带着上一位读者的注脚。</p>
+            <div class="post-foot">
+              <span>本月借阅 340 次</span>
+              <div class="actions">
+                <button class="act like" data-count="40" aria-label="为这个话题点赞">♥ 点赞 <b>40</b></button>
+                <button class="act save" aria-label="收藏这个话题">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="no-result" id="noResult">没有找到匹配的话题，换一个关键词试试，或者清空筛选看看全部内容。</p>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story" aria-labelledby="story-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Neighbor Stories</span>
+        <h2 id="story-title">住在海角的人们</h2>
+        <p>社区的温度往往藏在细节里。下面这些片段，来自社区海角上真实发生过的日常交流。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=800&q=70" alt="社区海角志愿者王阿姨在楼栋门口向进出居民问好" loading="lazy" width="800" height="600">
+        </figure>
+        <div>
+          <h3>“我记得每户人家的门牌”</h3>
+          <p>
+            三号楼的王阿姨是社区海角最早的志愿管理员之一。她把楼里六十多户的情况画成一张手绘表，谁家老人独居、谁家有学龄孩子、谁家最近在装修，她都心里有数。去年冬天，一位老人在楼道里突发不适，正是王阿姨在社区海角的楼组板块里发出的求助帖，让十分钟内聚集了四位邻居帮忙。
+          </p>
+          <p>
+            “其实没有什么诀窍，就是愿意多问一句。”王阿姨说，社区海角让她不用挨家敲门，也能把消息传到需要的人手里。
+          </p>
+          <ul class="split-list">
+            <li><span aria-hidden="true">🌤️</span><div><b>清晨问候</b>每天早上第一条“今日天气与出行提醒”。</div></li>
+            <li><span aria-hidden="true">🧺</span><div><b>临时托付</b>上班族的快递与晾晒互相关照。</div></li>
+            <li><span aria-hidden="true">🎂</span><div><b>生日月帖</b>楼组里当月生日的邻居会收到一份小惊喜。</div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于社区海角的常见问题</h2>
+        <p>第一次来到社区海角？这些回答能帮你更快找到自己的位置。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">社区海角是收费平台吗？<i aria-hidden="true">+</i></button>
+          <div class="faq-a"><p>居民日常使用社区海角完全免费，包括发帖、互助、报名活动与订阅资讯。部分由居民自发组织的线下收费活动，会在报名页面清晰标注费用构成，平台不经手相关款项。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何加入自己所在片区的社区海角？<i aria-hidden="true">+</i></button>
+          <div class="faq-a"><p>点击页面下方的“加入社区”入口，填写所在小区与楼栋信息，经楼组管理员核实后即可加入对应的讨论区。同一账号可以同时加入多个兴趣小组，但楼组区需要完成基础身份确认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">发布求助或纠纷内容有什么审核规则？<i aria-hidden="true">+</i></button>
+          <div class="faq-a"><p>社区海角鼓励客观、可核实的信息。涉及个人隐私、指向性指控或未经确认的消息，将由志愿管理员先行提示补充说明。邻里矛盾类内容建议优先私信沟通，必要时可在平台内申请调解支持。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">我的信息会被用于商业推广吗？<i aria-hidden="true">+</i></button>
+          <div class="faq-a"><p>不会。社区海角的居民资料仅用于社区服务匹配，不向第三方出售或共享。商业类信息须走公开的“周边生活”板块并标明来源，居民可随时关闭相关推送。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">怎样成为社区海角的志愿管理员？<i aria-hidden="true">+</i></button>
+          <div class="faq-a"><p>每个楼栋可推选一到两名志愿管理员，负责通知转发、话题引导与秩序维护。社区海角每季度会对志愿管理员进行一次交流与规则培训，欢迎有耐心、愿沟通的邻居报名。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Join Us</span>
+        <h2 id="join-title">在社区海角找到你的位置</h2>
+        <p>不论你是刚搬来的新住户，还是住了十几年的老邻居，这里都有可以参与的入口。</p>
+      </div>
+      <div class="join-grid">
+        <div class="join-card">
+          <h3>成为居民成员</h3>
+          <p>加入所在片区的社区海角讨论区，接收通知、参与活动、发起互助。</p>
+          <button class="btn btn-primary" type="button" data-open-modal="join">填写加入信息</button>
+        </div>
+        <div class="join-card">
+          <h3>报名志愿管理员</h3>
+          <p>协助楼组信息传递与话题维护，参与社区海角议事与规则共建。</p>
+          <button class="btn btn-ghost" type="button" data-open-modal="volunteer">了解管理员职责</button>
+        </div>
+        <div class="join-card soon">
+          <h3>推荐身边话题</h3>
+          <p>发现值得被更多邻居看到的活动与故事，欢迎推荐给社区海角编辑部。</p>
+          <button class="btn btn-accent" type="button" data-open-modal="topic">推荐话题</button>
+        </div>
+        <div class="join-card">
+          <h3>反馈与建议</h3>
+          <p>使用中遇到的任何问题，都可以通过反馈入口告诉我们，我们会逐条记录。</p>
+          <button class="btn btn-ghost" type="button" data-open-modal="feedback">提交反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true">海</span>社区海角</div>
+        <p style="font-size:.9rem;max-width:22rem;">
+          社区海角是一个以邻里关系为核心的社区生活平台，围绕社区活动、邻里互助、生活资讯与社区文化持续提供本地化服务，让社区里每一次微小的连接都被看见。
+        </p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于海角</a></li>
+          <li><a href="#values">社区价值</a></li>
+          <li><a href="#topics">热门话题</a></li>
+          <li><a href="#story">邻里故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区服务</h4>
+        <ul>
+          <li><a href="#join">加入社区</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#topics">活动报名</a></li>
+          <li><a href="#values">互助发布</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>服务热线：400-820-1180</li>
+          <li>邮件：hello@shequhaijiao.example</li>
+          <li>线下服务站：中心广场东侧 1 号</li>
+          <li><button class="act" id="copyLink" type="button">复制本页链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 社区海角 · 让邻里关系更近一步</span>
+      <span>社区海角 · 邻里生活交流平台 · 居民共同维护</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">加入社区海角</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#postList .post'));
+  var searchInput = document.getElementById('topicSearch');
+  var noResult = document.getElementById('noResult');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(p){
+      var catOk = (currentCat === 'all') || (p.dataset.cat === currentCat);
+      var kw = (p.dataset.keywords + ' ' + p.textContent).toLowerCase();
+      var searchOk = !q || kw.indexOf(q) !== -1;
+      var show = catOk && searchOk;
+      p.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    noResult.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* like / save */
+  document.querySelectorAll('#postList .like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.querySelector('b').textContent = liked ? base + 1 : base;
+      showToast(liked ? '已为这个话题点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('#postList .save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏，稍后可在后台查看' : '已取消收藏');
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll('#faqList .faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){ showToast('请手动复制地址栏链接'); });
+    } else {
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        document.execCommand('copy'); document.body.removeChild(ta);
+        showToast('链接已复制到剪贴板');
+      }catch(e){ showToast('请手动复制地址栏链接'); }
+    }
+  });
+
+  /* modal */
+  var backdrop = document.getElementById('modalBackdrop');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  var modalContent = {
+    join: {
+      title: '加入社区海角',
+      html: '<p>填写所在片区与楼栋信息，楼组管理员会在一到两个工作日内与你确认。</p>' +
+            '<div class="field"><label for="mName">称呼</label><input id="mName" type="text" placeholder="例如：李女士"></div>' +
+            '<div class="field"><label for="mArea">所在小区与楼栋</label><input id="mArea" type="text" placeholder="例如：海角花园 5 号楼"></div>' +
+            '<button class="btn btn-primary" type="button" data-submit="加入申请已记录，我们会尽快与你联系。" style="width:100%">提交加入信息</button>'
+    },
+    volunteer: {
+      title: '志愿管理员职责说明',
+      html: '<p>志愿管理员由楼栋居民推选产生，主要负责通知转发、话题引导与秩序维护，不承担任何收费职责。</p>' +
+            '<ul style="font-size:.92rem;color:#4c5f5d;padding-left:1.1rem;">' +
+            '<li>协助转发物业与街道的正式通知</li>' +
+            '<li>整理楼组常见求助与共享资源清单</li>' +
+            '<li>参与季度议事会与规则讨论</li></ul>' +
+            '<button class="btn btn-primary" type="button" data-submit="报名意向已记录，管理员会与你联系。" style="width:100%;margin-top:1rem">我要报名</button>'
+    },
+    topic: {
+      title: '推荐社区海角话题',
+      html: '<p>如果你身边有值得被更多邻居看到的活动、故事或资讯，欢迎推荐给我们。</p>' +
+            '<div class="field"><label for="mTopic">推荐内容简介</label><input id="mTopic" type="text" placeholder="例如：社区屋顶花园开放日"></div>' +
+            '<div class="field"><label for="mTopicDesc">补充说明</label><textarea id="mTopicDesc" rows="3" placeholder="时间、地点和大概内容"></textarea></div>' +
+            '<button class="btn btn-accent" type="button" data-submit="话题推荐已收到，感谢你的分享。" style="width:100%">提交推荐</button>'
+    },
+    feedback: {
+      title: '提交反馈与建议',
+      html: '<p>我们会认真阅读每一条反馈，并持续优化社区海角的使用体验。</p>' +
+            '<div class="field"><label for="mFb">留言内容</label><textarea id="mFb" rows="4" placeholder="请描述你遇到的问题或建议"></textarea></div>' +
+            '<button class="btn btn-primary" type="button" data-submit="反馈已提交，感谢你的建议。" style="width:100%">发送反馈</button>'
+    }
+  };
+
+  function openModal(key){
+    var data = modalContent[key];
+    if(!data){ return; }
+    modalTitle.textContent = data.title;
+    modalBody.innerHTML = data.html;
+    backdrop.classList.add('show');
+    var first = modalBody.querySelector('input,textarea,button');
+    if(first){ first.focus(); }
+  }
+  document.querySelectorAll('[data-open-modal]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      openModal(btn.dataset.openModal);
+    });
+  });
+  function closeModal(){
+    backdrop.classList.remove('show');
+  }
+  modalClose.addEventListener('click', closeModal);
+  backdrop.addEventListener('click', function(e){
+    if(e.target === backdrop){ closeModal(); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && backdrop.classList.contains('show')){ closeModal(); }
+  });
+  modalBody.addEventListener('click', function(e){
+    if(e.target.matches('[data-submit]')){
+      closeModal();
+      showToast(e.target.dataset.submit);
+    }
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive: true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
